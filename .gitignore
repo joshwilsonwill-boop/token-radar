@@ -1,2 +1,7 @@
 out/
 out2/
+
+# Environment variables (never commit secrets)
+.env
+.env.*
+!.env.example
